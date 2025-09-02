@@ -1,0 +1,7 @@
+CREATE TABLE users (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(105),
+  email VARCHAR(105),
+  age INT,
+  gender VARCHAR(15)
+);
